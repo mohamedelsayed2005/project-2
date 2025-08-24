@@ -1,0 +1,1243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #ffffff;
+}
+header {
+    display: block;
+    unicode-bidi: isolate;
+}
+.head1 {
+    height: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-flow: wrap;
+    margin-left: 30px;
+    margin-right: 20px;
+    margin-top: 7px;
+}
+.head1 div a {
+    height: 100%;
+    color: #292621;
+    padding: 0 10px;
+    position: relative; 
+    overflow: hidden;  
+}
+
+.head1 a::before,
+.head1 a::after {
+    content: "";
+    width: 2px;
+    height: 0; 
+    background: #f00;
+    position: absolute;
+    transition: height 0.5s ease; 
+}
+
+.head1 a::before {
+    left: 0;
+    bottom: 0;
+}
+
+.head1 a::after {
+    right: 0;
+    top: 0;
+}
+
+.head1 a:hover::before,
+.head1 a:hover::after {
+    height: 100%; 
+}
+.head1 a{
+    text-decoration: none;
+    font-size: 17px;
+    
+}
+.i-1 i:hover{
+    transform: scalex(-1);
+    color: red;
+}
+.part1{
+background-image: url(../images/newlogo2.png);
+width: 230px;
+height: 80px;
+background-size:contain;
+background-size: 90%;
+background-repeat: no-repeat;
+margin-left: 70px;
+background-position: center;
+}
+
+.area-2 a {
+    padding: 10px;
+    font-size: 18px;
+    color: #16161a;
+}
+nav {
+    display: block;
+    unicode-bidi: isolate;
+}
+ul {
+    display: block;
+    list-style-type: disc;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    padding-inline-start: 40px;
+    unicode-bidi: isolate;
+}
+li{
+    text-align: -webkit-match-parent;
+    unicode-bidi: isolate;
+}
+.head2 .part2 .link-center {
+    position: relative;
+    padding: 8px 12px;
+}
+
+.head2 .part2 .link-center::before {
+    border-width: 0 2px;
+    width: 94%;
+    height: 100%;
+    transition: 0.3s;
+    transform: scale(1, 0);
+    transform-origin: bottom;
+}
+
+
+.head2 .part2 .link-center::after, 
+.head2 .part2 .link-center::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-color: #f00;
+    border-style: solid;
+    visibility: hidden;
+    opacity: 0;
+}
+
+
+.head2 .part2 .link-center::after {
+    border-width: 2px 0;
+    width: 97%;
+    height: 95%;
+    transition: 0.6s;
+    transform: scale(0, 1);
+    transform-origin: left;
+}
+
+.head2 .part2 .link-center:hover::before,
+.head2 .part2 .link-center:hover::after {
+    visibility: visible;
+    opacity: 1;
+    transform: scale(1, 1);
+}
+
+.head2 .main-menue {
+    position: relative;
+    z-index: 10;
+}
+
+.fa-angle-down:before {
+    content: "\f107";
+}
+
+.head2 .main-menue .drop-menue {
+    width: 280px;
+    padding: 15px;
+    display: flex;         
+    gap: 30px;             
+    background: #fff;
+    position: absolute;
+    top:40px;
+    left: -100%;
+    border-radius: 10px;
+    box-shadow: 1px 1px 2px #00000070, -1px -1px 2px #00000070;
+    transition: 0.5s;
+    visibility: hidden;
+    opacity: 0;
+    transform: scale(0, 0);
+    z-index: 5;
+}
+
+.head2 .main-menue:hover .drop-menue {
+    visibility: visible;
+    opacity: 1;
+    transform: scale(1, 1);
+}
+
+.head2 .main-menue .drop-menue ul {
+    display: flex;
+    flex-direction: column;   
+    gap: 8px;                 
+    padding: 0;
+    margin: 0;
+}
+
+.head2 .drop-menue li {
+    list-style: none;
+    margin: 0;
+}
+
+.head2 .drop-menue li a {
+    padding: 4px 0;
+    display: block;
+    color: #16161a;
+    text-decoration: none;
+}
+
+.head2 .drop-menue li a:hover {
+    color: #f00;
+}
+.first-li {
+text-decoration: dotted;
+color: #000;
+}
+.head2 a {
+    padding: 10px;
+    font-size: 18px;
+    color: #16161a;
+    text-decoration: none;
+}
+
+:is(dir, menu, ol, ul) ul {
+    list-style-type: circle;
+}
+
+:is(dir, dl, menu, ol, ul) ul {
+    margin-block-start: 0px;
+    margin-block-end: 0px;
+}
+
+
+.part3 .bag {
+    position: relative; 
+}
+
+.part3 .bag::after,
+.part3 .bag::before {
+    content: "2";
+    width: 20px;
+    height: 20px;
+    background: red;
+    color: #fff;
+    line-height: 20px;
+    text-align: center;
+    border-radius: 50%;
+    position: absolute;
+    transition: 0.5s;
+    left: calc(100% - 15px - 15px);
+    top: -8;
+}
+
+.part3 .bag::before {
+    z-index: -1;
+}
+
+.part3 .bag:hover::after,
+.part3 .bag:hover::before {
+    transform: translateY(-5px); 
+}
+.head2 {
+    display: flex;
+    justify-content: space-between;    
+    align-items: center;           
+    padding: 10px 20px;             
+    background: #fff;                
+}
+
+.head2 .part1 img {
+    max-height: 50px; 
+}
+
+.head2 .part2 nav ul {
+    display: flex;        
+    gap: 20px;            
+    list-style: none;     
+    margin: 0;
+    padding: 0;
+}
+
+.head2 .part2 nav ul li {
+    position: relative;  
+}
+.head2 a:hover{
+    color: red;
+}
+.head2 .part3 {
+    display: flex;
+    gap: 15px;   
+    align-items: center;
+}
+.head3{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    background-color: #16161a;
+}
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+.head3 a {
+    color: #CEBD9C;
+    height: 25px;
+    border-bottom: 2px solid #CEBD9C;
+    transition: .3s;
+}
+.head3 a:hover{
+    letter-spacing: 1.5px;
+}
+a {
+    text-decoration: none;
+    display: inline-block;
+}
+main{
+    display: flex;
+}
+
+.background {
+    width: 100%;
+    height: 90vh;
+    background: url(../images/watch.png.webp);
+    background-color: rgba(255, 122, 122, 0.27);
+    background-repeat: no-repeat;
+    position: relative;
+    background-size: contain; 
+    background-position:90%;
+
+}
+.background .text  {
+    width: 500px;
+    text-align: center;
+    position: absolute;
+    top: 30%;
+    left: 20%;
+}
+.background span {
+    color: #f00;
+    font-family: 'Clicker Script', cursive;
+    font-size: 50px;
+    text-align: center;
+}
+.background h1 {
+    padding: 0 10px;
+    text-align: center;
+    font-size: 48px;
+    color: #16161a;
+}
+.background p {
+    width: 450px;
+    font-size: 18px;
+    color: #74706B;
+    margin: 15px auto 30px;
+    padding: 0 20px;
+}
+.background a {
+    background: #16161a;
+    color: #fff;
+    font-size: 20px;
+    padding: 15px 25px;
+    transition: 0.5s;
+}
+.background a:hover{
+    background-color: white;
+    border: 1px solid black;
+    color: #16161a;
+}
+/*      m///////////////////////////////////////////////////////////////////////////////////////////m                         */
+.choose-container {
+    width: 95%;
+    height: 80vh;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.stories, .novels, .references {
+    width: 350px;
+    height: 55vh;
+    position: relative;
+    overflow: hidden;
+}
+.stories >div, .novels>div, .references>div{
+    height: 25%;
+    width: 100%;
+    background: -webkit-linear-gradient(top,rgba(0,0,0,0), black);
+    position: absolute;
+    bottom: 0;
+}
+.stories img, .novels img, .references img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.stories:hover img,
+.novels:hover img,
+.references:hover img {
+    transform: scale(1.03);
+}
+
+.choose-content {
+    position: absolute;
+    top: 95%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.choose-content p {
+    color: rgb(255, 255, 255);
+    font-size: 24px;
+    margin: 0;
+    transition: 1s;
+}
+
+.choose-content a {
+    text-decoration: none;
+    color: goldenrod;
+    font-size: 21px;
+    padding-bottom: 7px;
+    position: relative;
+    transform: translateY(100%);
+    opacity: 0;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.choose-content a::after {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 2px;
+    left: 0;
+    bottom: 0;
+    background-color: goldenrod;
+}
+.stories:hover .choose-content p,
+.novels:hover .choose-content p,
+.references:hover .choose-content p {
+    transform: translateY(-15px); 
+}
+.stories:hover .choose-content a,
+.novels:hover .choose-content a,
+.references:hover .choose-content a {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/*m////////////////////////////////////////////////////////////////////////////////m*/
+.trending{
+    width: 100%;
+    height: 170px;
+    position: relative;
+
+}
+.trending-hed{
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: row;
+    text-transform: capitalize;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.trending-title{
+    font-size: 18px;
+    margin-left: 55px;
+    color: #001f54;
+    white-space: nowrap;
+
+}
+.tre-links{
+    margin-left: 712px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+}
+.trending-h1{
+    margin-right: 17px;
+    font-size: 15px;
+    color: #001f54;
+    cursor: pointer;
+
+}
+.trending-h2{
+    margin-right: 17px;
+    font-size: 15px;
+    color: #e10600;
+    cursor: pointer;
+
+}
+.trending-h3{
+    margin-right: 17px;
+    font-size: 15px;
+    color: #001f54;
+    cursor: pointer;
+
+}
+.trending-h4{
+
+    font-size: 15px;
+    color: #001f54;
+    cursor: pointer;
+}
+.trending hr {
+    width: 93%;
+    margin: auto;
+    height: 1.5px;
+    background-color: #000;
+    margin-top: 15px;
+    position: relative;
+    z-index: 1; 
+}
+
+.trending-h2 hr {
+    position: absolute; 
+    bottom: 0; 
+    left: 76.8%; 
+    width: 83px;
+    height: 4px;
+    background-color: #e10600;
+    z-index: 2; 
+    margin: 0;
+    top: 45px;
+}
+/*m///////////////////////////////////////////////////////////////////////////////////////////////m*/
+.sec2
+{
+    width: 100%;
+    height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.sec2-container1
+{
+    width: 90%;
+    height: 100%;
+    margin-top: -300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+.sec2-container2
+{
+    width: 99vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec2-container2 > a:first-child
+{
+    margin: -50px 15px  0  0;
+}
+.sec2-container2 > a:last-child
+{
+    margin: -50px 0  0  15px;
+}
+
+.sec2-cards
+{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sec2-brand
+{
+    width: 23% ;
+    height: 450px;
+    padding-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sec2-image
+{
+    width: 100%;
+    height: 355px;
+    perspective: 600px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 10px;
+}
+
+.sec2-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+.ces2-rott
+{
+    width: 100%;
+    height: 98%;
+    background-image: url(../images/rotate.webp);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    transition: 0.5s;
+    transform: rotateY(90deg);
+    visibility: hidden;
+    transform-style: preserve-3d;
+}
+.sec2-brand:hover  .ces2-rott
+{
+    transform: rotateY(0deg);
+    visibility: visible;
+    transition-delay: 0.3s;
+}
+
+.sec2-icon
+{
+    position: absolute;
+    z-index: 2;
+    margin-top: 200px;
+    transform: translatey(50%);
+    display: flex;
+    transition: 1s;
+    justify-content: center;
+    opacity: 0;
+}
+.sec2-brand:hover .sec2-icon
+{
+    transform: translatey(0);
+    opacity: 1;
+}
+
+.sec2-icon i
+{
+    background-color: white;
+    width: 60px;
+    height: 50px;
+    font-size: 30px;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+}
+
+.sec2-icon i:hover
+{
+    background-color: red;
+    color: white;
+}
+
+.sec2-icon a
+{
+    text-decoration: none;
+}
+
+.sec2-brand  h3  a, .sec2-brand  p
+{
+    font-size: 21px;
+    font-family:Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    color: black;
+}
+
+.sec2-brand:hover  h3  a
+{
+    color: red;
+}
+
+.sec2-brand  del
+{
+    opacity: 0.7;
+}
+.bob{
+    font-size: 35px;
+    font-weight: bold;
+    color: #42577c;
+}
+.bob:hover{
+    color: #001f54;
+}
+
+/*m///////////////////////............................................................................................m*/
+.customer{
+    width: 100%;
+    height: 60vh;
+}
+.customer-container{
+    position: relative;
+    background-color: #f2fffe;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.customer-icons{
+    position: absolute;
+    display: flex;
+    padding-top: 25vh;
+    margin-left: 110px;
+    margin-right: 110px;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 40px;
+    left: 0;
+    right: 0;
+    color: #42577c;
+    cursor: pointer;
+    z-index: 10px;
+}
+.customer-icons i:hover{
+    color: #001f54;
+}
+.customer-info{
+    height: 100%;
+    width: 60%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.customer-title{
+    padding-top: 40px;
+    font-size: 40;
+}
+.customer-p{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 27px;
+    color: rgb(176, 176, 176);
+}
+.customer-underline{
+    width: 100%;
+    height: 2px;
+    background-color: #001f54;
+}
+.customer-image img{
+    height: 130px;
+    width: 130px;
+    background-color: #001f54;
+    border-radius: 50%;
+    margin-top: 45px;
+    margin-left: -130px;
+}
+.customer-name{
+    margin-top: -95px;
+    font-size: 22;
+    padding-left: 7px;
+    text-transform: capitalize;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.customer-job{
+    padding-left: 7px;
+    font-size: 20;
+    color: gray;
+    text-transform: capitalize;
+}
+/*m......................................................................................m*/
+.like{
+    width: 100%;
+    height: 100vh;
+
+}
+.like-title{
+    text-align: center;
+    font-size: 25;
+    text-transform: capitalize;
+    padding-top: 80px;
+}
+.like-icons{
+    position: absolute;
+    display: flex;
+    padding-top: 35vh;
+    margin-left: 80px;
+    margin-right: 80px;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 40px;
+    left: 0;
+    right: 0;
+    color: #42577c;
+    cursor: pointer;
+    z-index: 10px;
+}
+.like-icons i:hover{
+    color: #001f54;
+}
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 22px;
+}
+
+.box-img {
+  position: relative;
+  width: 310px;
+  height: 420px;
+  overflow: hidden;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.box-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.box-img::before {
+  content: "";
+  position: absolute;
+  top: -100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../images/tenzel.jpg"); 
+  background-size: cover;  
+  background-position: center;
+  background-repeat: no-repeat;  transition: top 1s ease;
+  z-index: 1;
+}
+
+.box-img:hover::before {
+  top: 0;
+}
+
+.icons {
+    width: 300px;
+    height: 45px;
+    text-align: center;
+    position: absolute;
+    bottom: 50px;
+    left: 72%;
+    transform: translateX(-50%) translateY(30px);
+    display: flex;
+    opacity: 0;
+    transition: all 0.6s ease 0.3s;
+    z-index: 2;
+}
+
+.icons i {
+    font-size: 33px;
+    background: rgb(255, 255, 255);
+    text-align: center;
+    padding: 10px;
+    color: black;
+    transition: 0.3s ease;
+}
+
+.icons i:hover {
+    background: #e10600;
+    color: white;
+    animation-name:;
+}
+
+.box-img:hover .icons {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+.shake-icon:hover {
+    animation: colorChange .1s ease forwards;
+    animation-iteration-count: 4;
+  }
+  
+  @keyframes colorChange {
+    0%   { background-color: rgb(255, 255, 255); color:  black;}
+    25%  {  background-color : rgb(252, 173, 173);color: darkgray; }
+    50%   {  background-color: rgb(246, 132, 132);color:gray; }
+    75%  { background-color: red; color: rgb(180, 179, 179);}
+    100%   { background-color: red; color: white;}
+  }
+    .like hr {
+    width: 100%;
+    height: 1.5px;         
+    background-color: #000; 
+    border: none;          
+    margin-top: 50px;       
+}
+.box-img h2{
+    margin-top: 200px;
+}
+
+/*m.......................................................................................................m*/
+.news{
+    height: 100vh;
+    width: 100%;
+    background-color:#f2fffe;
+    margin-top: -92px;
+}
+
+.news-title{
+    padding-top: 20px;
+    text-align: center;
+    text-transform: capitalize;
+    font-size: 25px;
+}
+
+.news-container{
+    display: flex;
+    justify-content: space-around;
+    margin: 25px 0;
+}
+
+.news-box1, .news-box2, .news-box3 {
+    width: 430px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.news-box1 { margin-left: 60px; }
+.news-box3 { margin-right: 60px; }
+
+.box1-photo{
+    width: 100%;
+    height: 400px;
+    background-image: url(../images/braclet.webp);
+    background-size: cover;
+    transition: transform 0.5s ease;
+}
+.box2-photo{
+    width: 100%;
+    height: 400px;
+    background-image: url(../images/watch55.webp);
+    background-size: cover;
+    transition: transform 0.5s ease;
+}
+.box3-photo{
+    width: 100%;
+    height: 400px;
+    background-image: url(../images/braceler.webp);
+    background-size: cover;
+    transition: transform 0.5s ease;
+
+}
+
+.under-photo{
+    font-size: 17px;
+    color: #687181;
+    margin: 15px 0;
+}
+
+.photo-title{
+    font-size: 22px;
+    color: #365c57;
+    margin-bottom: 15px;
+    transition: color 0.5s ease;
+}
+
+.photo-p{
+    font-size: 18px;
+    color: black;
+    margin-bottom: 15px;
+}
+
+.photo-a{
+    font-size: 20px;
+    color: #4559c7;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.news-box1:hover .box1-photo,
+.news-box2:hover .box2-photo,
+.news-box3:hover .box3-photo {
+    transform: scale(1.03);
+}
+
+.news-box1:hover .photo-title,
+.news-box2:hover .photo-title,
+.news-box3:hover .photo-title {
+    color: red;
+}
+
+.photo-a:hover {
+    color: #e10600;
+    font-size: 22px;
+}
+
+.photo-a:hover ~ .photo-title {
+    color: red;
+}
+
+.news hr{
+    width: 100%;
+    height: 2px;
+    border: none;
+    background-color: #001f54;
+    margin-top: 70px;
+    transition: none !important; 
+    transform: none !important;   
+    color: inherit !important;
+}
+
+/*m///////////////////////m///////////////////////////////////////////////////////////////////////////////////m*/ 
+
+.icon{
+    width: 100%;
+    height: 30vh;
+}
+.icon-container{
+    display: flex;
+    width: 100%;
+height: 100%;
+}
+.icon1{
+    margin-top: 50px;
+    margin-right: 130px;
+    text-align: center;
+
+}
+.icon2{
+    margin-top: 50px;
+
+    margin-right: 150px;
+    text-align: center;
+
+}
+.icon3{
+    margin-top: 50px;
+
+    margin-right: 150px;
+    text-align: center;
+
+}
+.icon3 i{
+    margin-left: 30px;
+}
+.icon4{
+    margin-top: 50px;
+
+    margin-right: 130px;
+    text-align: center;
+
+}
+
+.icon-i{
+    width: 80;
+    height: 70;
+    text-align: center;
+    margin-left: 50px;
+    position: relative;
+    overflow: hidden;
+}
+.icon-i i{
+    font-size: 40px;
+}
+.icoo i{
+    margin-top: 5px;
+    transition: .1s;
+    color: gray;
+}
+.icoo2{
+    margin-top: 30px;
+    transition: .1s;
+}
+.icon-i:hover .icoo2{
+    transform: translateY(-60px);
+    color:black;
+}
+.icon-i:hover .icoo{
+    transform: translateY(-60px);
+}
+.icon h2{
+    margin-bottom: 7px;
+}
+/*<//////.......................................?????..........................//////>*/
+.final{
+    width: 100%;
+    height: 80vh;
+    background-color: black;
+}
+.final-container{
+    width: 100%;
+    height: 100%;
+}
+.top{
+    width: 100%;
+    height: 18vh;
+    display: flex;
+}
+.top-info{
+    margin-left: 100px;
+    margin-top: 5vh;
+}
+.top-info h2{
+    margin-bottom: 7px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-transform: capitalize;
+    font-size: 25px;
+    font-weight: bold;
+    color: #ffffff;
+}
+.top-info p{
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+.top-box{
+    margin-left: 150px;
+    margin-top: 5vh;
+}
+.top-box input{
+    width: 400;
+    height: 50;
+}
+.email-input::placeholder {
+    color: rgb(166, 166, 166);
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 5px;
+}
+.top-box button{
+    width: 150;
+    height: 50;
+    padding-bottom: 4px;
+    border: 1px red;
+    color: aliceblue;
+    background-color: #e10600;
+    font-size: 20px;
+    text-align: center;
+    text-transform: capitalize;
+    font-family:'Times New Roman', Times, serif;
+}
+.top-icon{
+    width: 130;
+    height: 50;
+    margin-left: 150px;
+    margin-top: 7vh;
+    font-size: 25px;
+    display: flex;
+    justify-content: space-evenly;
+    color: rgb(147, 145, 145);
+}
+.top-icon i:hover {
+    color: white;
+    transform: scale(1.05);
+}
+.final-underline{
+    height: 1px;
+    width: 87%;
+    background-color: rgb(255, 0, 0);
+    margin-left: 100px;
+}
+.final-content{
+    width: 100%;
+    height: 48vh;
+    display: flex;
+}
+.mid-icon {
+    width: 290px;
+    height: 190px;
+    background-image: url(../images/newlogo.png);
+    background-size: cover;
+    background-position: 150%;
+    margin-left: 30px;
+    margin-top: 50px;
+}
+
+.mid-content{
+    margin-top: 60px;
+    margin-left: 320px;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.men{
+    display: flex;
+    flex-direction: column;
+    white-space: nowrap;
+
+}
+
+
+.women{
+    display: flex;
+    flex-direction: column;
+    margin-left: 100px;
+    white-space: nowrap;
+
+}
+.baby{
+    display: flex;
+    flex-direction: column;
+    margin-left: 100px;
+    white-space: nowrap;
+
+
+}
+.quick{
+    display: flex;
+    flex-direction: column;
+    margin-left: 100px;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+
+}
+.men h2,.women h2,.baby h2, .quick h2{
+    padding-bottom: 15px;
+    padding-top: 20px;
+    font-size: 25;
+    color: white;
+    flex-wrap: nowrap;
+}
+.men a ,.women a,.baby a, .quick a{
+    margin-top: 10px;
+    font-size: 18;
+    text-decoration: none;
+    color: gray;
+}
+.men a:hover,
+.women a:hover,
+.baby a:hover,
+.quick a:hover {
+    color: white;
+    text-decoration: underline;
+}
+.final-text{
+    text-align: center;
+}
+.final-text p{
+    color: white;
+    padding-top: 20px;
+    line-height: 1.5;
+}
+.final-text a{
+    color: red;
+    transition: .2s;
+    font-size: 18;
+}
+.final-text a:hover{
+    letter-spacing: 1px;
+}
